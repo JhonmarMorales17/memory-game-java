@@ -1,0 +1,21 @@
+# Memory Game - Jhonmar Morales C.I 31607934
+
+# Archivos compilados
+*.class
+bin/
+
+#Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+#Datos del Juego
+scores.dat
+
+#IDEs
+.vscode/
+.idea/
+*iml
+
+#Logs
+*.log
